@@ -3,7 +3,7 @@ Welcome to the SOEN342_Best_Team_Ever wiki! This is the first repo created for t
 # About
 Crafting and building an E-learning platform
 
-Team
+# Team
 Matthew Beaulieu [matthew.beaulieu631@gmail.com](mailto:matthew.beaulieu631@gmail.com) <br/>
 Diana Alexandra Merlusca [dianamerlusca2001@gmail.com](mailto:dianamerlusca2001@gmail.com)  <br/>
 Agnes Croteau [agnes.croteau@gmail.com](mailto:agnes.croteau@gmail.com)  <br/>
