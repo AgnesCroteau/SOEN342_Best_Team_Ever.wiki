@@ -1,6 +1,6 @@
 Welcome to the SOEN342_Best_Team_Ever wiki! This is the first repo created for the project
 
-About
+# H1 About
 Crafting and building an E-learning platform
 
 Team
