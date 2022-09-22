@@ -1,6 +1,7 @@
 # Meeting #1: Date:Sept 22th, 2022 2:00PM
-Attendees: Jason, Matthew, Bogdan, Diana, Agnes , Zi Hao, Kenny, Cedric
-Absentees : Robayth
+Attendees: Jason, Matthew, Bogdan, Diana, Agnes , Zi Hao, Kenny, Cedric <br/>
+Absentees : Robayth <br/>
+Duration : 30 minutes
 * Presentation (icebreaker, team building discussions, etc.)
 * Division of tasks for the first sprint (Elicitation techniques, Comparisons,etc.)
 * Assigned a Team Leader (Bogdan Podariu)
