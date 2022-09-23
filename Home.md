@@ -12,4 +12,6 @@ Bogdan Podariu [podariuBogdan1@gmail.com](mailto:podariuBogdan1@gmail.com)  <br/
 Zi Hao Tan [zihaotan429@gmail.com](mailto:zihaotan429@gmail.com) <br/>
 Kenny Phan [kennyphan100@gmail.com](mailto:kennyphan100@gmail.com) <br/>
 Cédric Michaud [michaud.cedric18@gmail.com](mailto:michaud.cedric18@gmail.com) <br/>
+Robayth Dhrubo [robaythshahrin@gmail.com](mailto:robaythshahrin@gmail.com) <br/>
+
 
