@@ -13,8 +13,8 @@ Duration : 30 minutes
 * Completing the ellicitation techniques
 * Final organization of the document
 * Brainstorming session about the features 
-# Meeting #3: Date: Jan 29th, 2022 8:05 PM
-Attendees: X, Y and Z
-
-* task 1
-* task 2
+# Meeting #3: Date: Oct 1st, 2022 11:00 AM
+Attendees: All team members
+Duration : 60 minutes
+* Agreemenent on all complimentary features 
+* Validation and verification of the google docs by team members to make sure that the different parts of the projects all fit together
