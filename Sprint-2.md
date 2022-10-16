@@ -1,5 +1,5 @@
 # Meeting #1: Date:Oct 16th, 2022 11h30AM
-Attendees: All team members
+Attendees: All team members <br/>
 Duration: 30 minutes
 
 * Separation of the different tasks that need to be done for phase 2
