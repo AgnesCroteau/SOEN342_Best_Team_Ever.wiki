@@ -1,9 +1,10 @@
-# Meeting #1: Date:Sept 22th, 2022 2:00PM
-Attendees: X, Y and Z
+# Meeting #1: Date:Oct 16th, 2022 11h30AM
+Attendees: All team members
+Duration: 30 minutes
 
-* task 1 done
-* task 2 done
-* future task: 50% done
+* Separation of the different tasks that need to be done for phase 2
+* Assigned the different tasks to team members
+* Creation of the Google Docs for the work in team
 # Meeting #2: Date: Jan 25th, 2022 8:05 PM
 Attendees: X, Y and Z
 
